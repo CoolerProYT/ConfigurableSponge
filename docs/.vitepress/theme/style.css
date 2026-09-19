@@ -1,0 +1,78 @@
+:root {
+  --vp-c-brand-1: #806300;
+  --vp-c-brand-2: #977500;
+  --vp-c-brand-3: #ad8700;
+  --vp-c-brand-soft: rgba(173, 135, 0, 0.14);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #a88400 15%, #2a7fb8);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(226, 190, 60, 0.4) 0%, rgba(226, 190, 60, 0) 70%);
+  --vp-home-hero-image-filter: blur(44px);
+
+  /* Minecraft container colors. */
+  --cs-slot-bg: #8b8b8b;
+  --cs-slot-dark: #373737;
+  --cs-slot-light: #ffffff;
+
+  /* Simulator tiles. */
+  --cs-water: #3f76c4;
+  --cs-empty: #e9e6dc;
+  --cs-sponge: #e2be3c;
+  --cs-sponge-edge: #5f4a00;
+  --cs-grid-line: #c9c5b7;
+}
+
+.dark {
+  --vp-c-brand-1: #ecc94b;
+  --vp-c-brand-2: #d8b23a;
+  --vp-c-brand-3: #b8942a;
+  --vp-c-brand-soft: rgba(236, 201, 75, 0.16);
+  --vp-home-hero-name-background: linear-gradient(120deg, #ecc94b 15%, #5aa4de);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(236, 201, 75, 0.3) 0%, rgba(236, 201, 75, 0) 70%);
+
+  --cs-water: #2f5f9f;
+  --cs-empty: #1e2024;
+  --cs-sponge: #ecc94b;
+  --cs-sponge-edge: #fff3b0;
+  --cs-grid-line: #34373d;
+}
+
+/* Pixel art stays crisp at any size. */
+.VPHero .image-src,
+.pixelated {
+  image-rendering: pixelated;
+}
+
+.VPHero .image-src {
+  width: 220px;
+  height: 220px;
+}
+
+@media (max-width: 959px) {
+  .VPHero .image-src {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+/* Slots sit inside table cells without stretching the row. */
+.vp-doc td .cs-item {
+  margin: 2px 0;
+}
+
+.cs-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin: 12px 0;
+}
+
+/* Extra section under the home page features. The home layout already pads it. */
+.cs-home-section {
+  margin-top: 48px;
+}
+
+.cs-home-section h2 {
+  margin-top: 0;
+  border-top: none;
+}
